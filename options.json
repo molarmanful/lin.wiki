@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "a.-Home.md",
+      "b.-Setup.md",
+      "c.-Hello,-world!.md",
+      "d.-Stack.md",
+      "e.-Data@a.-Numbers.md",
+      "e.-Data@b.-Keys.md",
+      "e.-Data@c.-Strings-and-Functions.md",
+      "e.-Data@d.-Lists-and-Objects.md",
+      "Magic-Dot.md",
+      "The-Multistack-of-Madness.md"
+    ]
+  },
+  "separator": "@",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
