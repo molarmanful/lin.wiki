@@ -7,16 +7,14 @@
   "rules": {
     "exclude": [],
     "order": [
-      "a.-Home.md",
-      "b.-Setup.md",
-      "c.-Hello,-world!.md",
-      "d.-Stack.md",
-      "e.-Data@a.-Numbers.md",
-      "e.-Data@b.-Keys.md",
-      "e.-Data@c.-Strings-and-Functions.md",
-      "e.-Data@d.-Lists-and-Objects.md",
-      "Magic-Dot.md",
-      "The-Multistack-of-Madness.md"
+      "Home.md",
+      "a.-Setup.md",
+      "b.-Hello,-world!.md",
+      "c.-Stack.md",
+      "d.-Data@a.-Numbers.md",
+      "d.-Data@b.-Keys.md",
+      "d.-Data@c.-Strings-and-Functions.md",
+      "d.-Data@d.-Lists-and-Objects.md"
     ]
   },
   "separator": "@",

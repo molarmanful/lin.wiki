@@ -1,12 +1,12 @@
-  * [a. Home](./a.-Home)
-  * [b. Setup](./b.-Setup)
-  * [c. Hello, world!](./c.-Hello,-world!)
-  * [d. Stack](./d.-Stack)
-  * e. Data
-    * [a. Numbers](./e.-Data%40a.-Numbers)
-    * [b. Keys](./e.-Data%40b.-Keys)
-    * [c. Strings and Functions](./e.-Data%40c.-Strings-and-Functions)
-    * [d. Lists and Objects](./e.-Data%40d.-Lists-and-Objects)
+  * [Home](./Home)
+  * [a. Setup](./a.-Setup)
+  * [b. Hello, world!](./b.-Hello,-world!)
+  * [c. Stack](./c.-Stack)
+  * d. Data
+    * [a. Numbers](./d.-Data%40a.-Numbers)
+    * [b. Keys](./d.-Data%40b.-Keys)
+    * [c. Strings and Functions](./d.-Data%40c.-Strings-and-Functions)
+    * [d. Lists and Objects](./d.-Data%40d.-Lists-and-Objects)
   * [Magic Dot](./Magic-Dot)
   * [The Multistack of Madness](./The-Multistack-of-Madness)
 
