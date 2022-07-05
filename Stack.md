@@ -20,7 +20,7 @@ Both expressions can be represented by a syntax tree:
   *
 ```
 
-lin's implementation of RPN utilizes stacks -- data structures which store data used by lin. Values are always pushed to the top of the stack, and commands manipulate the stack in various ways. Using the above example, the process might look something like this:
+lin's implementation of RPN utilizes stacks -- data structures which store data used by lin. Values are generally pushed to the top of the stack, and commands manipulate the stack in various ways. Using the above example, the process might look something like this:
 
 ```
 CMD    STACK

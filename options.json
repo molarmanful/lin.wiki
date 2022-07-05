@@ -2,19 +2,24 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "{{{subitems}}}\n"
+    "category-1": "# Navigation\n\n{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [],
     "order": [
       "Home.md",
-      "a.-Setup.md",
-      "b.-Hello,-world!.md",
-      "c.-Stack.md",
-      "d.-Data@a.-Numbers.md",
-      "d.-Data@b.-Keys.md",
-      "d.-Data@c.-Strings-and-Functions.md",
-      "d.-Data@d.-Lists-and-Objects.md"
+      "Setup.md",
+      "Hello,-world!.md",
+      "Stack.md",
+      "Data@Numbers.md",
+      "Data@Keys.md",
+      "Data@Strings-and-Functions.md",
+      "Data@Lists-and-Objects.md",
+      "Data@Type-Coercion.md",
+      "The-Magic-Dot.md",
+      "Flow.md",
+      "The-Multistack-of-Madness.md",
+      "Scope.md"
     ]
   },
   "separator": "@",

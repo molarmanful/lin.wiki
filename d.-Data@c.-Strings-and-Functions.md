@@ -1,1 +1,0 @@
-Strings in lin are effectively equivalent to functions.
