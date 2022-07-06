@@ -1,0 +1,1 @@
+For some reason, lin can create stacks other than the main stack. Currently the implementation of multiple stacks is a bit useless, but hopefully this will become more useful in the future with multithreading.
