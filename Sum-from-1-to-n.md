@@ -3,7 +3,7 @@ Given a number *n*, get the sum of numbers from 1 to *n*.
 
 # Approaches
 
-# Gauss
+## Gauss
 
 ```
 1000 ; outln
