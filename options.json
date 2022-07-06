@@ -2,7 +2,7 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "# Navigation\n\n{{{subitems}}}\n"
+    "category-1": "# Sections\n\n{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [],
@@ -16,8 +16,12 @@
       "Data_Strings-and-Functions.md",
       "Data_Lists-and-Objects.md",
       "Data_Type-Coercion.md",
+      "Data_Truth.md",
       "The-Magic-Dot.md",
-      "Flow.md",
+      "Flow_Multiline.md",
+      "Flow_Conditionals.md",
+      "Flow_Loops.md",
+      "Sum-from-1-to-n.md",
       "The-Multistack-of-Madness.md",
       "Scope.md"
     ]

@@ -30,11 +30,11 @@ Multi-character keys with a leading backslash `\` will push the rest of the key 
 
 ## `#` Keys
 
-Multi-character keys with a leading pound symbol `#` signify an ID. Normally, these kinds of keys are ignored; see [Strings and Functions](./Strings-and-Functions) for a use case.
+Multi-character keys with a leading pound symbol `#` signify an ID. Normally, these kinds of keys are ignored; see [Strings and Functions](./Data_Strings-and-Functions) for a use case.
 
 ## `.`
 
-See [Magic Dot](https://github.com/molarmanful/lin/wiki/Magic-Dot).
+See [Magic Dot](https://github.com/molarmanful/lin/wiki/The-Magic-Dot).
 
 # Command Keys
 

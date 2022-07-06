@@ -1,4 +1,4 @@
-# Navigation
+# Sections
 
   * [Home](./Home)
   * [Setup](./Setup)
@@ -10,8 +10,13 @@
     * [Strings and Functions](./Data_Strings-and-Functions)
     * [Lists and Objects](./Data_Lists-and-Objects)
     * [Type Coercion](./Data_Type-Coercion)
+    * [Truth](./Data_Truth)
   * [The Magic Dot](./The-Magic-Dot)
-  * [Flow](./Flow)
+  * Flow
+    * [Multiline](./Flow_Multiline)
+    * [Conditionals](./Flow_Conditionals)
+    * [Loops](./Flow_Loops)
+  * [Sum from 1 to n](./Sum-from-1-to-n)
   * [The Multistack of Madness](./The-Multistack-of-Madness)
   * [Scope](./Scope)
 
