@@ -39,4 +39,4 @@ RESULT: 1 2 3 4 5 6 7 8 9 10
 RESULT: 1 2 3 4 5 6 7 8 9 10
 ```
 
-Alongside recursion, lin provides built-in commands to emulate loop structures found in other languages. `e*` repeats a function *n* times. `ew` is similar to while loops in other languages, following the structure `[cond func] [body func] ew`. While the popped item is truthy after executing the condition function on the stack, execute the body function.
+Alongside recursion, lin provides built-in commands to emulate loop structures found in other languages. `e*` repeats a function *n* times. `ew` is similar to while loops in other languages, following the structure `[cond func] [body func] ew` - while the popped item is truthy after executing the condition function on the stack, execute the body function.
