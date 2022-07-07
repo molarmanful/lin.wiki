@@ -1,5 +1,5 @@
-[lin](./logo-dark.png#gh-dark-mode-only)
-[lin](./logo-light.png#gh-light-mode-only)
+![lin](./logo-dark.png#gh-dark-mode-only)
+![lin](./logo-light.png#gh-light-mode-only)
 
 Welcome to the wiki for lin, an experimental stack-based programming language that blurs the lines between esoteric and practical.
 
