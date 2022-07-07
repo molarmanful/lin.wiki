@@ -21,4 +21,4 @@ RESULT: 3 2
 RESULT: 125
 ```
 
-We can use `$( ... )` in conjunction with `.#` to create named lambda "arguments" with proper scoping.
+We can use `$( ... )` in conjunction with `.#` (equivalent to `sl`) to create named lambda "arguments" with proper scoping.
