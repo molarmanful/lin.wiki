@@ -1,0 +1,3 @@
+> ⚠️ **WARNING**: lin currently **in development** and is **NOT** meant for use in production. Although theoretically possible, I would **strongly, strongly discouraged** you from using lin to power any software infrastructure for nuclear reactors, financial institution databases, manned/unmanned spaceflight modules, or any other entities of significant strategic importance. **You have been warned.**
+
+> Made with ❤️ by Ben Pang (@molarmanful).
