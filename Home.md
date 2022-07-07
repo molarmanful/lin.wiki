@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/7122029/177314066-b4f3ad6e-3c37-4ca6-a312-11385d7d8c57.png)
+[lin](https://github.com/molarmanful/lin/blob/master/logo-dark.png#gh-dark-mode-only)
+[lin](https://github.com/molarmanful/lin/blob/master/logo-light.png#gh-light-mode-only)
 
 Welcome to the wiki for lin, an experimental stack-based programming language that blurs the lines between esoteric and practical.
 
