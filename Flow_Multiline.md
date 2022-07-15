@@ -14,14 +14,14 @@ However, it's possible to access and execute other lines with the help of comman
 
 ```
 1 ; 2
-3e@
+2e@
 1+
 5 ;;
 
 RESULT: 1 6 2
 ```
 
-`e@` executes the 0-indexed line. `;` executes the next line. `;;` executes the previous line. `@` executes the current line.
+`e@` executes (current line + *n*) line. `;` executes the next line. `;;` executes the previous line. `@` executes the current line.
 
 `;` in particular is quite useful for splitting code into multiple, more readable lines. See [Loops](./Flow_Loops) to see how these commands can be used to create loops.
 

@@ -1,4 +1,5 @@
 # Problem
+
 Given a number *n*, get the sum of numbers from 1 to *n*.
 
 # Approaches
