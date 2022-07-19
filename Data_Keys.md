@@ -1,4 +1,4 @@
-Technically when parsing code, lin only distinguishes between 2 constructs: numbers and keys. Any string of characters that is not a digit, or whitespace will be parsed as a key.
+Technically when parsing code, lin only distinguishes between 3 constructs: numbers, string literals, and keys. Any string of characters that is not a digit, or whitespace will be parsed as a key.
 
 Examples of keys:
 
