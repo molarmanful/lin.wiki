@@ -8,6 +8,7 @@
     "exclude": [],
     "order": [
       "Home.md",
+      "Overview.md",
       "Setup.md",
       "Hello,-world!.md",
       "Stack.md",
@@ -23,7 +24,9 @@
       "Flow_Loops.md",
       "Sum-from-1-to-n.md",
       "Scope.md",
-      "The-Multistack-of-Madness.md"
+      "The-Multistack-of-Madness.md",
+      "Vectorization.md",
+      "Traversal.md"
     ]
   },
   "separator": "_",
